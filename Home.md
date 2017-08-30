@@ -51,7 +51,7 @@ And the class itself might look like:
 
 ```ruby
 # extenal_auth_google.rb
-module ExternalAuth
+module ExternalAuthorize
   class Google
       def initialize(access_code)
         @access_code = access_code
@@ -144,7 +144,7 @@ end
 And the class itself might look like:
 ```ruby
 # require 'google/api_client'
-module MobileAuthorize
+module ExternalAuthorize
   class Facebook
     def initialize(auth_code)
       @auth_code = auth_code
